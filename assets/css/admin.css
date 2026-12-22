@@ -1,0 +1,360 @@
+/**
+ * WebMNS Inventory Bridge - Modern SaaS Admin UI
+ */
+:root {
+	--wcssp-brand: #4f46e5;
+	--wcssp-brand-hover: #4338ca;
+	--wcssp-brand-soft: #eef2ff;
+	--wcssp-surface: #ffffff;
+	--wcssp-bg: #f8fafc;
+	--wcssp-text: #0f172a;
+	--wcssp-muted: #64748b;
+	--wcssp-border: #e2e8f0;
+	--wcssp-success: #10b981;
+	--wcssp-warning: #f59e0b;
+	--wcssp-danger: #ef4444;
+	--wcssp-radius: 12px;
+}
+
+.wcssp-app-shell {
+	max-width: 1220px;
+	margin: 20px 20px 60px 0;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+	color: var(--wcssp-text);
+}
+
+.wcssp-topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: var(--wcssp-surface);
+	padding: 20px 24px;
+	border-radius: var(--wcssp-radius);
+	border: 1px solid var(--wcssp-border);
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+	margin-bottom: 20px;
+}
+
+.wcssp-brand {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.wcssp-logo-box {
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	background: var(--wcssp-brand-soft);
+	color: var(--wcssp-brand);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.wcssp-title-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.wcssp-title-row h1 {
+	font-size: 20px;
+	font-weight: 700;
+	margin: 0;
+	color: var(--wcssp-text);
+}
+
+.wcssp-version {
+	font-size: 12px;
+	color: var(--wcssp-muted);
+	background: var(--wcssp-bg);
+	padding: 2px 8px;
+	border-radius: 99px;
+	border: 1px solid var(--wcssp-border);
+}
+
+.wcssp-subtitle {
+	margin: 4px 0 0;
+	color: var(--wcssp-muted);
+	font-size: 13px;
+}
+
+.wcssp-badge {
+	font-size: 11px;
+	font-weight: 700;
+	padding: 3px 10px;
+	border-radius: 99px;
+	letter-spacing: 0.4px;
+}
+
+.wcssp-badge-pro {
+	background: #dcfce7;
+	color: #15803d;
+}
+
+.wcssp-badge-free {
+	background: #f1f5f9;
+	color: #475569;
+}
+
+.wcssp-dev-switch {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+	background: var(--wcssp-bg);
+	padding: 8px 14px;
+	border-radius: 99px;
+	border: 1px solid var(--wcssp-border);
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.wcssp-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.wcssp-kpi-card {
+	background: var(--wcssp-surface);
+	border: 1px solid var(--wcssp-border);
+	border-radius: var(--wcssp-radius);
+	padding: 18px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.wcssp-kpi-label {
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	color: var(--wcssp-muted);
+}
+
+.wcssp-kpi-value {
+	font-size: 22px;
+	font-weight: 700;
+	color: var(--wcssp-text);
+}
+
+.wcssp-text-success {
+	color: var(--wcssp-success);
+}
+
+.wcssp-kpi-meta {
+	font-size: 12px;
+	color: var(--wcssp-muted);
+}
+
+.wcssp-tabs-nav {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 20px;
+	border-bottom: 1px solid var(--wcssp-border);
+	padding-bottom: 12px;
+}
+
+.wcssp-tab-btn {
+	background: var(--wcssp-surface);
+	border: 1px solid var(--wcssp-border);
+	padding: 10px 16px;
+	border-radius: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--wcssp-muted);
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	transition: all 0.15s ease;
+}
+
+.wcssp-tab-btn.active,
+.wcssp-tab-btn:hover {
+	background: var(--wcssp-brand);
+	color: #ffffff;
+	border-color: var(--wcssp-brand);
+}
+
+.wcssp-pill-pro {
+	background: #fef3c7;
+	color: #b45309;
+	font-size: 10px;
+	padding: 2px 6px;
+	border-radius: 6px;
+	font-weight: 700;
+}
+
+.wcssp-tab-panel {
+	display: none;
+}
+
+.wcssp-tab-panel.active {
+	display: block;
+}
+
+.wcssp-card {
+	background: var(--wcssp-surface);
+	border: 1px solid var(--wcssp-border);
+	border-radius: var(--wcssp-radius);
+	padding: 24px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.wcssp-card-header h2 {
+	margin: 0 0 6px;
+	font-size: 17px;
+	font-weight: 700;
+}
+
+.wcssp-card-header p {
+	margin: 0 0 20px;
+	color: var(--wcssp-muted);
+	font-size: 13px;
+}
+
+.wcssp-form-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 18px;
+}
+
+.wcssp-col-span-2 {
+	grid-column: span 2;
+}
+
+.wcssp-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.wcssp-field label {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--wcssp-text);
+}
+
+.wcssp-field input,
+.wcssp-field select {
+	padding: 9px 12px;
+	border-radius: 8px;
+	border: 1px solid var(--wcssp-border);
+	font-size: 13px;
+	width: 100%;
+}
+
+.wcssp-btn-row {
+	margin-top: 16px;
+	display: flex;
+	gap: 12px;
+	align-items: center;
+}
+
+.wcssp-btn {
+	padding: 10px 18px;
+	border-radius: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+	border: 1px solid transparent;
+	transition: all 0.15s ease;
+}
+
+.wcssp-btn-primary {
+	background: var(--wcssp-brand);
+	color: #ffffff;
+}
+
+.wcssp-btn-primary:hover {
+	background: var(--wcssp-brand-hover);
+}
+
+.wcssp-btn-secondary {
+	background: var(--wcssp-bg);
+	color: var(--wcssp-text);
+	border-color: var(--wcssp-border);
+}
+
+.wcssp-btn-danger {
+	background: #fee2e2;
+	color: #b91c1c;
+	border-color: #fecaca;
+}
+
+.wcssp-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+	margin-top: 12px;
+}
+
+.wcssp-table th,
+.wcssp-table td {
+	text-align: left;
+	padding: 11px 12px;
+	border-bottom: 1px solid var(--wcssp-border);
+}
+
+.wcssp-table th {
+	background: var(--wcssp-bg);
+	font-weight: 600;
+	color: var(--wcssp-muted);
+}
+
+.wcssp-sticky-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: var(--wcssp-surface);
+	border: 1px solid var(--wcssp-border);
+	padding: 16px 24px;
+	border-radius: var(--wcssp-radius);
+}
+
+.wcssp-toast-container {
+	position: fixed;
+	top: 46px;
+	right: 24px;
+	z-index: 99999;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.wcssp-toast {
+	background: #0f172a;
+	color: #ffffff;
+	padding: 12px 18px;
+	border-radius: 8px;
+	font-size: 13px;
+	font-weight: 500;
+	box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+.wcssp-pro-ribbon {
+	background: var(--wcssp-brand-soft);
+	color: var(--wcssp-brand);
+	padding: 10px 14px;
+	border-radius: 8px;
+	font-weight: 600;
+	font-size: 13px;
+	margin-bottom: 18px;
+}
+
+.wcssp-divider {
+	border: 0;
+	border-top: 1px solid var(--wcssp-border);
+	margin: 24px 0;
+}
+
+.wcssp-flex-between {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}

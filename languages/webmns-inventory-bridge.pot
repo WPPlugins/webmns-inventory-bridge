@@ -1,0 +1,688 @@
+# Copyright (C) 2026 WebMNS Studio
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WebMNS Inventory Bridge for Google Sheets and WooCommerce 1.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/webmns-inventory-bridge\n"
+"POT-Creation-Date: 2026-11-24T05:49:19+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: webmns-inventory-bridge\n"
+
+#. Plugin Name of the plugin
+#: webmns-inventory-bridge.php
+msgid "WebMNS Inventory Bridge for Google Sheets and WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: webmns-inventory-bridge.php
+msgid ""
+"Update WooCommerce prices and stock from a shared Google Sheet by SKU, with "
+"a Dry-Run preview before any change is written."
+msgstr ""
+
+#. Author of the plugin
+#: webmns-inventory-bridge.php
+msgid "WebMNS Studio"
+msgstr ""
+
+#. Author URI of the plugin
+#: webmns-inventory-bridge.php
+msgid "https://webmns.com"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:56 includes/class-wcssp-admin-ui.php:355
+msgid "WebMNS Inventory Bridge"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:57
+msgid "Inventory Bridge"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:107
+msgid "Saving changes..."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:108
+msgid "Settings saved successfully!"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:109
+msgid "Connecting to Google Sheets..."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:110
+msgid "Running synchronization..."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:111
+msgid "Dry-Run Simulation Results (No Database Changes Made)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:112
+msgid "Live Synchronization Completed"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:113 includes/class-wcssp-admin-ui.php:393
+msgid "Zero-Key CSV Linked"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:114 includes/class-wcssp-admin-ui.php:393
+msgid "Awaiting Sheet URL"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:115
+msgid "Updated:"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:116
+msgid "Skipped (MD5 Hash):"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:118
+msgid "Price Guard Blocked:"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:120
+msgid "Time:"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:121
+msgid "SKU"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:122
+msgid "Product"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:123 includes/class-wcssp-admin-ui.php:691
+msgid "Status"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:124
+msgid "Old Price"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:125
+msgid "New Price"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:126
+msgid "Old Stock"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:127
+msgid "New Stock"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:128
+msgid "Note"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:129
+msgid "Connection failed"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:130
+msgid "Sync failed"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:131
+msgid "Network error during synchronization."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:133
+msgid "Rollback error"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:134 includes/class-wcssp-admin-ui.php:303
+msgid "Developer mode is disabled."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:147 includes/class-wcssp-admin-ui.php:199
+#: includes/class-wcssp-admin-ui.php:230 includes/class-wcssp-admin-ui.php:265
+#: includes/class-wcssp-admin-ui.php:279 includes/class-wcssp-admin-ui.php:307
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:187
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:214
+msgid "Connected! Found %d product rows in Google Sheet."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:237
+msgid "Please configure and save your Google Sheet URL first."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:269
+msgid "Sync history logs cleared."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:291
+msgid ""
+"Rollback complete! Restored %d products to their previous prices and stock."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:319
+msgid "Developer Pro Preview Mode activated! All Pro features unlocked."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:320
+msgid "Switched back to Free Plan mode."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:367
+msgid "Google Sheets price and stock sync with Dry-Run preview"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:376
+msgid "Toggle Pro mode locally to test all premium features"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:379
+msgid "Developer Pro Preview"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:391
+msgid "Connection Mode"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:395
+msgid "No Google Cloud JSON required"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:398
+msgid "Total Products Updated"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:404
+msgid "Last run: %s"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:405
+msgid "No sync executed yet"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:410
+msgid "DB Writes Saved (Delta Hash)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:412
+msgid "Unchanged rows skipped via MD5 hash"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:418
+msgid "Price Guard & Rollback"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:419
+msgid "Protected"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:419
+msgid "License inactive"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:421
+msgid "Rollback snapshot available"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:421 includes/class-wcssp-admin-ui.php:433
+msgid "HPOS & CRUD Compliant"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:431
+msgid "Variation Sync"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:432
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:432
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:443
+msgid "1. Sheet Connection & Mapper"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:446
+msgid "2. Dry-Run & Live Sync"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:452
+msgid "3. Schedule, Formula & Price Guard"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:455
+msgid "4. Sync Logs & Rollback"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:464
+msgid "3. Sync Logs"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:476
+msgid "Zero-Key Google Sheet Connection"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:477
+msgid ""
+"In Google Sheets, click \"Share\" -> \"Anyone with the link can view\", then"
+" paste the URL below. No complex Google Cloud JSON keys needed."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:482
+msgid "Google Spreadsheet URL"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:486
+msgid "Sheet Tab GID (Default: 0)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:493
+msgid "Test Connection & Preview First 5 Rows"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:502
+msgid "Column Header Mapping"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:503
+msgid ""
+"Match the exact column header names from the first row of your Google Sheet."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:508
+msgid "SKU Column Header (Required)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:512
+msgid "Regular Price Column"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:516
+msgid "Sale Price Column (Optional)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:520
+msgid "Stock Quantity Column"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:524
+msgid "Stock Status Column (instock/outofstock)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:528
+msgid "Sync Variable Products (Variations)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:530
+msgid "Yes – Update variations by SKU"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:531
+msgid "No – Simple products only"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:542
+msgid "Risk-Free Dry-Run Simulation & Live Batch Sync"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:543
+msgid ""
+"Run a Dry-Run first to inspect Old vs. New prices and stock before writing "
+"anything to your WooCommerce database."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:549
+msgid "Run Dry-Run Simulation (Safe Preview)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:552
+msgid "Apply Live Synchronization Now"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:559
+msgid "1-Click Rollback Last Sync"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:580
+msgid "Activate your Pro license to use these settings."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:585
+msgid "Automated Action Scheduler"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:586
+msgid ""
+"Automatically pull supplier price lists in the background without slowing "
+"down front-end visitors."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:591
+msgid "Background Auto-Sync Interval"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:593
+msgid "Manual Only"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:594
+msgid "Every 15 Minutes (Action Scheduler)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:595
+msgid "Every 1 Hour"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:596
+msgid "Every 6 Hours"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:597
+msgid "Once Daily"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:606
+msgid "On-The-Fly Price Markup Formula & Psychological Rounding"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:607
+msgid ""
+"Automatically add your retail margin to supplier prices and round to .99."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:612
+msgid "Price Adjustment Rule"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:614
+msgid "Use exact price from Google Sheet"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:615
+msgid "Percentage Markup / Discount (+/- %)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:616
+msgid "Fixed Amount Markup (+/- $)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:621
+msgid "Markup Value (e.g. 25 for +25%)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:626
+msgid "Psychological Price Rounding"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:628
+msgid "No rounding (keep exact cents)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:629
+msgid "Round to .99 (e.g. 19.99)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:630
+msgid "Round to nearest whole integer"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:638
+msgid ""
+"Price Guard Protection & Custom Meta Mapping (Wholesale / Cost of Goods)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:639
+msgid "Prevent supplier spreadsheet typos from zeroing out your store prices."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:644
+msgid "Enable Price Guard Safety Lock"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:646
+msgid "Yes – Block $0 prices and steep drops"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:647
+msgid "No"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:652
+msgid "Max Allowed Single-Sync Price Drop (%)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:657
+msgid "Sheet Column for Custom Meta (Optional)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:662
+msgid "Target WooCommerce Meta Key"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:678
+msgid "Synchronization Audit Logs"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:679
+msgid "History of synchronization runs."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:682
+msgid "Clear Logs"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:689
+msgid "Date / Time"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:690
+msgid "Trigger"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:692
+msgid "Updated"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:693
+msgid "Skipped (Hash)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:697
+msgid "Guard Blocked"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:701
+msgid "Duration"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:702
+msgid "Summary"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:708
+msgid "No synchronization logs recorded yet."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:746
+msgid "Why Upgrade to Inventory Bridge Pro?"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:747
+msgid ""
+"Automate your entire supplier inventory pipeline and protect your store "
+"margins."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:753
+msgid "Feature"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:754
+msgid "Free Version"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:755
+msgid "Pro Edition ($29/year)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:760
+msgid "Zero-API-Key Google Sheets CSV Connection"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:761 includes/class-wcssp-admin-ui.php:762
+#: includes/class-wcssp-admin-ui.php:766 includes/class-wcssp-admin-ui.php:767
+#: includes/class-wcssp-admin-ui.php:776 includes/class-wcssp-admin-ui.php:777
+#: includes/class-wcssp-admin-ui.php:782 includes/class-wcssp-admin-ui.php:787
+#: includes/class-wcssp-admin-ui.php:792
+msgid "Included"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:765
+msgid "Risk-Free Dry-Run Simulation Table"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:770
+msgid "Background Auto-Sync (Every 15m / 1h / Daily)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:772
+msgid "Action Scheduler Powered"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:775
+msgid "Variable Products & Variations Support"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:780
+msgid "Price Markup Formula (+/- %) & .99 Rounding"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:785
+msgid "Price Guard Protection & 1-Click Snapshot Rollback"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:790
+msgid "Custom Meta Field Sync (Wholesale / Cost of Goods)"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:807
+msgid ""
+"Scheduled background sync, price markup formulas, Price Guard, rollback and "
+"custom meta mapping are available in the separate Pro edition."
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:808
+msgid "Learn more"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:818
+msgid "Delete plugin tables and settings on uninstall"
+msgstr ""
+
+#: includes/class-wcssp-admin-ui.php:821
+msgid "Save All Settings"
+msgstr ""
+
+#: includes/class-wcssp-freemius.php:160
+msgid "PRO PREVIEW"
+msgstr ""
+
+#: includes/class-wcssp-freemius.php:160
+msgid "PRO ACTIVE"
+msgstr ""
+
+#: includes/class-wcssp-freemius.php:162
+msgid "FREE PLAN"
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:113
+msgid "SKU Not Found"
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:119
+msgid "No matching WooCommerce product with this SKU."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:140
+msgid "Product variation skipped (variation sync is turned off in settings)."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:195
+msgid "Blocked by Price Guard: Zero price detected in sheet."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:212
+msgid "Blocked by Price Guard: Price drop exceeds %d%% safety threshold."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:250
+msgid "Skipped via MD5 Delta Hash (no changes)."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:325
+msgid "Ready to update (Dry-Run simulation)."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:326
+msgid "Updated via WooCommerce CRUD."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:394
+msgid "An active Pro license is required for rollback."
+msgstr ""
+
+#: includes/class-wcssp-product-updater.php:399
+msgid "No rollback snapshot found for the last sync."
+msgstr ""
+
+#: includes/class-wcssp-sheets-fetcher.php:22
+msgid "Google Sheet URL cannot be empty."
+msgstr ""
+
+#: includes/class-wcssp-sheets-fetcher.php:51
+msgid ""
+"Invalid Google Sheets URL format. Please paste a valid Google Spreadsheet "
+"link."
+msgstr ""
+
+#: includes/class-wcssp-sheets-fetcher.php:86
+msgid ""
+"Google Sheets returned HTTP status %d. Make sure sharing is set to \"Anyone "
+"with the link can view\"."
+msgstr ""
+
+#: includes/class-wcssp-sheets-fetcher.php:94
+msgid "The fetched Google Sheet is empty."
+msgstr ""
+
+#: includes/class-wcssp-sheets-fetcher.php:101
+msgid ""
+"This Google Sheet requires sign-in. In Google Sheets, click Share -> "
+"\"Anyone with the link\" -> Viewer."
+msgstr ""
+
+#: includes/class-wcssp-sheets-fetcher.php:120
+msgid "CSV content is empty."
+msgstr ""
+
+#: includes/class-wcssp-sheets-fetcher.php:147
+msgid "Spreadsheet must contain at least a header row and one product row."
+msgstr ""
+
+#: premium/class-wcssp-scheduler.php:50
+msgid "Every 15 Minutes (Inventory Bridge Pro)"
+msgstr ""
+
+#: premium/class-wcssp-scheduler.php:54
+msgid "Every 6 Hours (Inventory Bridge Pro)"
+msgstr ""
